@@ -36,7 +36,7 @@ project_http_simples/
 └── README.md                    # este arquivo
 ```
 
-## Como rodar as aplicações (para demonstração ao professor)
+## Como rodar as aplicações
 
 Terminal 1:
 ```bash
@@ -86,5 +86,3 @@ O objetivo de cada teste está detalhado em [`TESTS.md`](TESTS.md).
 |---|---:|
 | Serviço de Estoque | 100% |
 | Serviço de Pedidos (+ cliente HTTP) | 96% |
-
-Ambas acima do mínimo de 90% exigido.
